@@ -34,6 +34,10 @@ J'ai suivi le projet avec GitHub. J'ai écrit une documentation technique et un 
 
 On cherche un film et les résultats s'affichent sans recharger la page. Les informations viennent d'une API, OMDb. Il y a aussi un carrousel et une page pour chaque film.
 
+![Page d'accueil du site de cinéma en JavaScript, avec son carrousel de films](/assets/site-cinema-javascript.webp)
+
+Le plus dur a été de comprendre comment attendre la réponse de l'API, avec `fetch` et `await`. Il fallait aussi éviter les films en double et les affiches cassées. Pour les doublons, je garde en mémoire l'identifiant de chaque film déjà affiché.
+
 **Ce que je montre :** une courte vidéo. Sur LinkedIn, mon post a dépassé les 1 000 affichages.
 
 ## Un site de vente de films en PHP et MySQL
@@ -50,10 +54,18 @@ Ici, pas de code. J'ai imaginé 7 utilisateurs types, puis dessiné 15 écrans p
 
 **Ce que je montre :** pourquoi j'ai fait ces choix, pas seulement les écrans.
 
+## Un jeu de combat en langage C
+
+C'est un jeu qui se joue dans le terminal. On choisit sa créature, on se bat au tour par tour et on gagne des niveaux. Il y a une boutique, un centre de soins et une sauvegarde dans un fichier.
+
+![Écrans du jeu de combat en C : menu, boutique, centre de soins et combat](/assets/jeu-combat-langage-c.webp)
+
+**Ce que je montre :** un combat en direct, parce que c'est plus parlant que des lignes de code.
+
 ## Mes autres projets
 
 - Le jeu des Amazones en Python, avec plusieurs tailles de plateau. Celui-là, je ne l'ai pas fait seule.
-- Un jeu de combat au tour par tour en C, avec une sauvegarde de la partie.
+- Une boutique de bijoux en HTML, CSS et Bootstrap, avec des catégories et une page par produit.
 - Une base de données MySQL pour partager des dépenses entre plusieurs personnes.
 - Ce site, fait pour un projet de référencement. L'histoire est sur la page [À propos](/a-propos/).
 
