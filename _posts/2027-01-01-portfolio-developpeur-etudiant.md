@@ -2,11 +2,13 @@
 title: "Portfolio de développeur étudiant : mes projets expliqués"
 court: Portfolio
 description: "Jeu en Python, site de cinéma, appli sur Figma : mes projets d'étudiante en informatique, et comment présenter les vôtres dans un portfolio."
-photo: photo-1558478551-1a378f63328e
-photo_alt: "Bureau clair avec un ordinateur portable et des carnets"
+visuel: /assets/suprailroad-application-transport-figma.webp
+photo_alt: "SupRailroad, appli de transport dessinée sur Figma, sur ordinateur et mobile"
 image:
-  path: "https://images.unsplash.com/photo-1558478551-1a378f63328e?w=1200&h=630&fit=crop&q=75&fm=jpg"
-  alt: "Bureau clair avec un ordinateur portable et des carnets"
+  path: /assets/portfolio-developpeur-etudiant.jpg
+  width: 1200
+  height: 630
+  alt: "SupRailroad, appli de transport dessinée sur Figma"
 ---
 Quand on débute, on croit souvent qu'on n'a rien à montrer. C'est faux. Les projets d'école comptent, à condition de bien les expliquer. Voici les miens, et ce que je mets en avant pour chacun.
 
@@ -14,7 +16,11 @@ Quand on débute, on croit souvent qu'on n'a rien à montrer. C'est faux. Les pr
 
 C'est le gros projet de ma première année. Je l'ai fait seule. J'ai adapté un jeu de société sur ordinateur, avec un plateau en hexagones et des plateaux qui s'enchaînent. L'interface est faite avec Tkinter.
 
-J'ai suivi le projet avec GitHub et j'ai écrit une documentation complète. À la fin, je l'ai présenté à l'oral avec une démonstration en direct. Il fallait le vendre comme un vrai produit.
+![Plateau vert du jeu Taupes et Compagnie codé en Python, avec les pions de deux joueurs](/assets/taupes-et-compagnie-jeu-python.webp)
+
+On peut y jouer de 2 à 4, sur le même ordinateur, en réseau ou contre l'ordinateur. Il y a aussi un mode où les plateaux sont créés au hasard.
+
+J'ai suivi le projet avec GitHub. J'ai écrit une documentation technique et un manuel pour les joueurs. À la fin, je l'ai présenté à l'oral avec une démonstration en direct. Il fallait le vendre comme un vrai produit.
 
 **Ce que je montre :** la démo d'abord, la documentation ensuite, et le code en dernier.
 
@@ -32,7 +38,9 @@ Il y a des comptes, une recherche et un panier. Les mots de passe sont protégé
 
 ## SupRailroad, une appli de transport sur Figma
 
-Ici, pas de code. J'ai imaginé 7 utilisateurs types, puis dessiné 15 écrans pour mobile et ordinateur.
+Ici, pas de code. J'ai imaginé 7 utilisateurs types, puis dessiné 15 écrans pour mobile et ordinateur. Il y a la vue du voyageur, celle du contrôleur et celle du responsable du réseau.
+
+![Tableau de bord SupRailroad avec les validations, les ventes et les alertes, dessiné sur Figma](/assets/suprailroad-tableau-de-bord-figma.jpg)
 
 **Ce que je montre :** pourquoi j'ai fait ces choix, pas seulement les écrans.
 

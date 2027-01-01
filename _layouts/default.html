@@ -33,7 +33,7 @@
 <p class="fil"><a href="/">Développeur freelance Paris</a> › {{ page.court }}</p>
 <h1>{{ page.title }}</h1>
 <p class="infos">Par <a href="/a-propos/">Hadassa Bismuth</a>, mis à jour le {{ page.date | date: "%d/%m/%Y" }}</p></div>
-<div class="cadre rond"><img src="https://images.unsplash.com/{{ page.photo }}?w=1000&q=70&fm=webp&fit=crop&ar=16:10" srcset="https://images.unsplash.com/{{ page.photo }}?w=600&q=70&fm=webp&fit=crop&ar=16:10 600w, https://images.unsplash.com/{{ page.photo }}?w=1000&q=70&fm=webp&fit=crop&ar=16:10 1000w" sizes="(max-width:980px) 92vw, 42vw" alt="{{ page.photo_alt }}" width="1600" height="1000" fetchpriority="high"></div>
+<div class="cadre rond">{% if page.visuel %}<img src="{{ page.visuel }}" alt="{{ page.photo_alt }}" width="1500" height="900" fetchpriority="high">{% else %}<img src="https://images.unsplash.com/{{ page.photo }}?w=1000&q=70&fm=webp&fit=crop&ar=16:10" srcset="https://images.unsplash.com/{{ page.photo }}?w=600&q=70&fm=webp&fit=crop&ar=16:10 600w, https://images.unsplash.com/{{ page.photo }}?w=1000&q=70&fm=webp&fit=crop&ar=16:10 1000w" sizes="(max-width:980px) 92vw, 42vw" alt="{{ page.photo_alt }}" width="1600" height="1000" fetchpriority="high">{% endif %}</div>
 </div></div>
 <div class="bloc corps">
 <nav class="sommaire cote" aria-label="Sommaire"><b>Dans cet article</b><ol></ol></nav>
@@ -47,7 +47,7 @@
 <p>Une question ? <a href="https://github.com/HBBIS/hbbis.github.io/issues/new" target="_blank" rel="noopener">Posez-la ici</a> avec un compte GitHub. Elle peut devenir un article.</p></div></aside>
 </div></article>
 <section class="bloc section"><h2>À lire ensuite</h2><div class="trois">
-{% assign n = 0 %}{% for p in site.posts %}{% if p.url != page.url and n < 3 %}{% assign n = n | plus: 1 %}<a class="carte photo" href="{{ p.url }}"><span class="cadre"><img src="https://images.unsplash.com/{{ p.photo }}?w=800&q=70&fm=webp&fit=crop&ar=16:10" srcset="https://images.unsplash.com/{{ p.photo }}?w=480&q=70&fm=webp&fit=crop&ar=16:10 480w, https://images.unsplash.com/{{ p.photo }}?w=800&q=70&fm=webp&fit=crop&ar=16:10 800w" sizes="(max-width:640px) 92vw, 31vw" alt="{{ p.photo_alt }}" width="1600" height="1000" loading="lazy"></span><span class="genre">{{ p.court }}</span><h3>{{ p.title }}</h3></a>
+{% assign n = 0 %}{% for p in site.posts %}{% if p.url != page.url and n < 3 %}{% assign n = n | plus: 1 %}<a class="carte photo" href="{{ p.url }}"><span class="cadre">{% if p.visuel %}<img src="{{ p.visuel }}" alt="{{ p.photo_alt }}" width="1500" height="900" loading="lazy">{% else %}<img src="https://images.unsplash.com/{{ p.photo }}?w=800&q=70&fm=webp&fit=crop&ar=16:10" srcset="https://images.unsplash.com/{{ p.photo }}?w=480&q=70&fm=webp&fit=crop&ar=16:10 480w, https://images.unsplash.com/{{ p.photo }}?w=800&q=70&fm=webp&fit=crop&ar=16:10 800w" sizes="(max-width:640px) 92vw, 31vw" alt="{{ p.photo_alt }}" width="1600" height="1000" loading="lazy">{% endif %}</span><span class="genre">{{ p.court }}</span><h3>{{ p.title }}</h3></a>
 {% endif %}{% endfor %}</div></section>
 {% else %}
 {{ content }}
