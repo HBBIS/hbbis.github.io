@@ -18,4 +18,6 @@ defaults:
     values: {layout: default, article: true}
   - scope: {path: ""}
     values: {image: {path: /assets/developpeur-freelance-paris.png, width: 1200, height: 630, alt: "Développeur freelance Paris, le guide"}}
+  - scope: {path: googlefc4595ca63857fe4.html}
+    values: {sitemap: false}
 exclude: [README.md]
