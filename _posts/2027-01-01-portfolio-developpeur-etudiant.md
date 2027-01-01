@@ -10,7 +10,7 @@ image:
   height: 630
   alt: "SupRailroad, appli de transport dessinée sur Figma"
 ---
-Quand on débute, on croit souvent qu'on n'a rien à montrer. C'est faux. Les projets d'école comptent, à condition de bien les expliquer. Voici les miens, et ce que je mets en avant pour chacun.
+Je suis étudiante en informatique. Voici les projets que j'ai faits pendant mes études, et à quoi chacun m'a servi. Si vous préparez votre portfolio, vous trouverez aussi quelques conseils à la fin.
 
 ## Taupes et Compagnie, un jeu de société en Python
 
@@ -22,7 +22,7 @@ On peut y jouer de 2 à 4, sur le même ordinateur, en réseau ou contre l'ordin
 
 J'ai suivi le projet avec GitHub. J'ai écrit une documentation technique et un manuel pour les joueurs. À la fin, je l'ai présenté à l'oral avec une démonstration en direct. Il fallait le vendre comme un vrai produit.
 
-**Ce que je montre :** la démo d'abord, la documentation ensuite, et le code en dernier.
+**À quoi il m'a servi :** organiser un gros projet du début à la fin, découper le code en parties, l'expliquer par écrit et le présenter à l'oral.
 
 <div class="demande">
 <div><strong>Le code vous intéresse ?</strong>
@@ -34,17 +34,17 @@ J'ai suivi le projet avec GitHub. J'ai écrit une documentation technique et un 
 
 On cherche un film et les résultats s'affichent sans recharger la page. Les informations viennent d'une API, OMDb. Il y a aussi un carrousel et une page pour chaque film.
 
-![Page d'accueil du site de cinéma en JavaScript, avec son carrousel de films](/assets/site-cinema-javascript.webp)
+![Page d'accueil du site de cinéma en JavaScript, avec son carrousel de films](/assets/site-cinema-javascript-accueil.webp)
 
 Le plus dur a été de comprendre comment attendre la réponse de l'API, avec `fetch` et `await`. Il fallait aussi éviter les films en double et les affiches cassées. Pour les doublons, je garde en mémoire l'identifiant de chaque film déjà affiché.
 
-**Ce que je montre :** une courte vidéo. Sur LinkedIn, mon post a dépassé les 1 000 affichages.
+**À quoi il m'a servi :** utiliser les données d'un autre service et modifier une page sans la recharger.
 
 ## Un site de vente de films en PHP et MySQL
 
 Il y a des comptes, une recherche et un panier. Les mots de passe sont protégés et les données sont dans une base MySQL.
 
-**Ce que je montre :** le parcours complet, de l'inscription au panier.
+**À quoi il m'a servi :** relier un site à une base de données, gérer des comptes et protéger les mots de passe.
 
 ## SupRailroad, une appli de transport sur Figma
 
@@ -52,7 +52,7 @@ Ici, pas de code. J'ai imaginé 7 utilisateurs types, puis dessiné 15 écrans p
 
 ![Tableau de bord SupRailroad avec les validations, les ventes et les alertes, dessiné sur Figma](/assets/suprailroad-tableau-de-bord-figma.jpg)
 
-**Ce que je montre :** pourquoi j'ai fait ces choix, pas seulement les écrans.
+**À quoi il m'a servi :** partir des besoins des gens avant de dessiner, et apprendre à utiliser Figma.
 
 ## Un jeu de combat en langage C
 
@@ -60,7 +60,7 @@ C'est un jeu qui se joue dans le terminal. On choisit sa créature, on se bat au
 
 ![Écrans du jeu de combat en C : menu, boutique, centre de soins et combat](/assets/jeu-combat-langage-c.webp)
 
-**Ce que je montre :** un combat en direct, parce que c'est plus parlant que des lignes de code.
+**À quoi il m'a servi :** séparer un programme en plusieurs fichiers, gérer la mémoire et sauvegarder une partie.
 
 ## Mes autres projets
 
