@@ -1,0 +1,21 @@
+title: Développeur freelance Paris
+tagline: le guide clair pour trouver ou devenir freelance
+description: Tarifs, statut, clients, choix du bon profil. Le guide simple sur le métier de développeur freelance à Paris.
+url: "https://hbbis.github.io"
+baseurl: ""
+lang: fr
+locale: fr_FR
+timezone: Europe/Paris
+author: Hadassa Bismuth
+permalink: /:title/
+markdown: kramdown
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: default, article: true}
+  - scope: {path: ""}
+    values: {image: {path: /assets/developpeur-freelance-paris.png, width: 1200, height: 630, alt: "Développeur freelance Paris, le guide"}}
+exclude: [README.md]

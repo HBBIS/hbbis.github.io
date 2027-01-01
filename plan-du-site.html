@@ -1,0 +1,8 @@
+---
+layout: default
+title: "Plan du site"
+description: "Toutes les pages du guide sur les développeurs freelances à Paris."
+permalink: /plan-du-site/
+---
+<div class="entete"><div class="bloc"><h1>Plan du site</h1><p class="intro">Toutes les pages du guide, au même endroit.</p></div></div>
+<div class="bloc pleine"><div class="deux texte"><div><h2>Pages</h2><ul><li><a href="/">Développeur freelance à Paris</a></li><li><a href="/calculateur/">Calculateur</a></li><li><a href="/blog/">Blog</a></li><li><a href="/lexique/">Lexique</a></li><li><a href="/a-propos/">À propos</a></li></ul></div><div><h2 style="margin-top:0">Articles</h2><ul>{% for p in site.posts %}<li><a href="{{ p.url }}">{{ p.title }}</a></li>{% endfor %}</ul></div></div></div>

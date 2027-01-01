@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+<link rel="preload" href="/assets/titres.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/icone.svg" type="image/svg+xml">
+{% feed_meta %}
+{% if page.article %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Développeur freelance Paris","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"{{ page.court }}","item":"{{ site.url }}{{ page.url }}"}]}</script>{% endif %}
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="haut" id="haut"><div class="bloc">
+<a class="logo" href="/"><img src="/assets/icone.svg" alt="" width="40" height="40"><span>Dev freelance <b>Paris</b></span></a>
+<button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Menu principal"><div class="liens">
+<a href="/tarif-developpeur-freelance-paris/"{% if page.url == '/tarif-developpeur-freelance-paris/' %} aria-current="page"{% endif %}>Tarifs</a>
+<a href="/trouver-developpeur-freelance-paris/"{% if page.url == '/trouver-developpeur-freelance-paris/' %} aria-current="page"{% endif %}>Trouver</a>
+<a href="/devenir-developpeur-freelance-paris/"{% if page.url == '/devenir-developpeur-freelance-paris/' %} aria-current="page"{% endif %}>Devenir</a>
+<a href="/blog/"{% if page.url == '/blog/' %} aria-current="page"{% endif %}>Blog</a>
+<a href="/a-propos/"{% if page.url == '/a-propos/' %} aria-current="page"{% endif %}>À propos</a>
+</div><a class="cta" href="/calculateur/"{% if page.url == '/calculateur/' %} aria-current="page"{% endif %}>Calculer un prix</a></nav>
+</div></header>
+<main id="contenu">
+{% if page.article %}
+<article>
+<div class="entete"><div class="bloc">
+<p class="fil"><a href="/">Développeur freelance Paris</a> › {{ page.court }}</p>
+<h1>{{ page.title }}</h1>
+<p class="infos">Par <a href="/a-propos/">Hadassa Bismuth</a>, mis à jour le {{ page.date | date: "%d/%m/%Y" }}</p>
+</div></div>
+<div class="bloc corps">
+<nav class="sommaire cote" aria-label="Sommaire"><b>Dans cet article</b><ol></ol></nav>
+<div class="texte">
+{{ content }}
+</div>
+<aside class="cote"><div class="carte"><h3>Partager l'article</h3><p>Il vous a aidé ? Envoyez-le à quelqu'un.</p>
+<a class="petit" href="https://www.linkedin.com/sharing/share-offsite/?url={{ site.url }}{{ page.url }}" target="_blank" rel="noopener">LinkedIn</a>
+<a class="petit" href="https://wa.me/?text={{ site.url }}{{ page.url }}" target="_blank" rel="noopener">WhatsApp</a>
+<button class="petit" data-copier="{{ site.url }}{{ page.url }}">Copier le lien</button>
+<p>Une question ? <a href="https://github.com/HBBIS/hbbis.github.io/issues/new" target="_blank" rel="noopener">Posez-la ici</a> avec un compte GitHub. Elle peut devenir un article.</p></div></aside>
+</div></article>
+<section class="bloc section"><h2>À lire ensuite</h2><div class="trois">
+{% assign n = 0 %}{% for p in site.posts %}{% if p.url != page.url and n < 3 %}{% assign n = n | plus: 1 %}<a class="carte" href="{{ p.url }}"><span class="genre">{{ p.court }}</span><h3>{{ p.title }}</h3></a>
+{% endif %}{% endfor %}</div></section>
+{% else %}
+{{ content }}
+{% endif %}
+</main>
+<footer class="bas"><div class="bloc">
+<div><a class="logo" href="/"><img src="/assets/icone-claire.svg" alt="" width="40" height="40"><span>Dev freelance <b>Paris</b></span></a><p>Site créé par Hadassa Bismuth, étudiante en informatique à Paris, dans le cadre d'un projet d'école.</p></div>
+<div><h2>Guides</h2><ul><li><a href="/tarif-developpeur-freelance-paris/">Tarifs</a></li><li><a href="/trouver-developpeur-freelance-paris/">Trouver un développeur</a></li><li><a href="/devenir-developpeur-freelance-paris/">Devenir freelance</a></li><li><a href="/statut-developpeur-freelance/">Choisir son statut</a></li></ul></div>
+<div><h2>Le site</h2><ul><li><a href="/calculateur/">Calculateur</a></li><li><a href="/lexique/">Lexique</a></li><li><a href="/plan-du-site/">Plan du site</a></li><li><a href="/a-propos/">À propos</a></li><li><a href="/feed.xml">Flux RSS</a></li></ul></div>
+</div></footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

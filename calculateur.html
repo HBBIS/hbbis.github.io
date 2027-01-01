@@ -1,0 +1,20 @@
+---
+layout: default
+title: "Calculateur : prix d'un développeur freelance à Paris"
+description: "Estimez le budget de votre projet ou ce qu'il reste à un développeur freelance en micro-entreprise. Gratuit et sans inscription."
+permalink: /calculateur/
+---
+<div class="entete"><div class="bloc"><h1>Calculateur du développeur freelance</h1><p class="intro">Le premier calcul est pour ceux qui cherchent un développeur, le deuxième pour ceux qui veulent se lancer.</p></div></div>
+<div class="bloc"><div class="duo"><form class="calc" data-calc="budget"><h2>Combien va coûter mon projet ?</h2>
+<label for="profil">Profil du développeur</label><select id="profil" name="tarif"><option value="420">Junior, 0 à 2 ans</option><option value="490" selected>Confirmé, 3 à 5 ans</option><option value="560">Senior, 6 à 9 ans</option><option value="630">Expert, 10 ans et plus</option></select>
+<label for="jours">Nombre de jours</label><input id="jours" name="jours" type="number" min="1" max="400" value="10">
+<p>Budget estimé, hors taxes<output>4 900 €</output></p></form>
+<form class="calc" data-calc="net"><h2>Combien va-t-il me rester ?</h2>
+<label for="tjm">Mon tarif par jour, en euros</label><input id="tjm" name="tarif" type="number" min="50" max="3000" value="420">
+<label for="jm">Jours facturés dans le mois</label><input id="jm" name="jours" type="number" min="1" max="31" value="10">
+<p>Après cotisations, avant impôt et frais<output>3 125 €</output></p></form></div>
+<div class="deux"><h2>Comment c'est calculé ?</h2><div>
+<p>Le budget, c'est le nombre de jours multiplié par le <a href="/tarif-developpeur-freelance-paris/">tarif médian à Paris</a> pour ce niveau d'expérience.</p>
+<p>Le deuxième calcul enlève 25,6 % de cotisations. C'est le taux d'une micro-entreprise en profession libérale non réglementée, sans aide au démarrage. Le détail est dans l'article sur le <a href="/statut-developpeur-freelance/">statut du développeur freelance</a>.</p>
+<p>Ce sont des estimations. Seul un devis donne le vrai prix d'un projet.</p>
+</div></div></div>
