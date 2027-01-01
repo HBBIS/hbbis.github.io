@@ -24,6 +24,12 @@ J'ai suivi le projet avec GitHub. J'ai écrit une documentation technique et un 
 
 **Ce que je montre :** la démo d'abord, la documentation ensuite, et le code en dernier.
 
+<div class="demande">
+<div><strong>Le code vous intéresse ?</strong>
+<p>Il est privé, mais je peux le partager. Écrivez-moi sur LinkedIn en me disant qui vous êtes et pourquoi vous voulez le voir.</p></div>
+<a class="bouton plein" href="https://www.linkedin.com/in/hadassa-bismuth/" target="_blank" rel="noopener">Demander le code</a>
+</div>
+
 ## Un site de cinéma en JavaScript
 
 On cherche un film et les résultats s'affichent sans recharger la page. Les informations viennent d'une API, OMDb. Il y a aussi un carrousel et une page pour chaque film.
