@@ -79,6 +79,7 @@ a.photo{padding:0;overflow:hidden}
 a.photo>*:not(.cadre){margin-left:26px;margin-right:26px}
 a.photo .genre{margin-top:22px;margin-bottom:14px}
 a.photo>:last-child{margin-bottom:28px}
+.trois a.photo>p:last-child{margin:0 26px 28px}
 a.photo:hover .cadre img{transform:scale(1.07)}
 .paris{margin:clamp(8px,1.4vw,24px) clamp(8px,1.4vw,24px) 0;border-radius:32px;overflow:hidden;background:var(--r)}
 .paris img{display:block;width:100%;height:clamp(220px,34vw,560px);object-fit:cover}
