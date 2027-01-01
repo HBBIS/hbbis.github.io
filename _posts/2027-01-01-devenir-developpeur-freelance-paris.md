@@ -20,7 +20,7 @@ Il vaut mieux être précis au début. On peut élargir ensuite.
 
 Un portfolio avec trois bons projets suffit. Pour chacun, dites quel était le problème, ce que vous avez fait et avec quels outils.
 
-Les projets d'école comptent aussi. Il faut juste dire que ce sont des projets d'école. Mettez le code sur GitHub si vous en avez le droit.
+Les projets d'école comptent aussi. Il faut juste dire que ce sont des projets d'école. Mettez le code sur GitHub si vous en avez le droit. Pour un exemple concret, regardez [mon portfolio d'étudiante](/portfolio-developpeur-etudiant/).
 
 ## 3. Créer son statut
 

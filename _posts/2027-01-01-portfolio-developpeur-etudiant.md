@@ -1,0 +1,58 @@
+---
+title: "Portfolio de développeur étudiant : mes projets expliqués"
+court: Portfolio
+description: "Jeu en Python, site de cinéma, appli sur Figma : mes projets d'étudiante en informatique, et comment présenter les vôtres dans un portfolio."
+photo: photo-1558478551-1a378f63328e
+photo_alt: "Bureau clair avec un ordinateur portable et des carnets"
+image:
+  path: "https://images.unsplash.com/photo-1558478551-1a378f63328e?w=1200&h=630&fit=crop&q=75&fm=jpg"
+  alt: "Bureau clair avec un ordinateur portable et des carnets"
+---
+Quand on débute, on croit souvent qu'on n'a rien à montrer. C'est faux. Les projets d'école comptent, à condition de bien les expliquer. Voici les miens, et ce que je mets en avant pour chacun.
+
+## Taupes et Compagnie, un jeu de société en Python
+
+C'est le gros projet de ma première année. Je l'ai fait seule. J'ai adapté un jeu de société sur ordinateur, avec un plateau en hexagones et des plateaux qui s'enchaînent. L'interface est faite avec Tkinter.
+
+J'ai suivi le projet avec GitHub et j'ai écrit une documentation complète. À la fin, je l'ai présenté à l'oral avec une démonstration en direct. Il fallait le vendre comme un vrai produit.
+
+**Ce que je montre :** la démo d'abord, la documentation ensuite, et le code en dernier.
+
+## Un site de cinéma en JavaScript
+
+On cherche un film et les résultats s'affichent sans recharger la page. Les informations viennent d'une API, OMDb. Il y a aussi un carrousel et une page pour chaque film.
+
+**Ce que je montre :** une courte vidéo. Sur LinkedIn, mon post a dépassé les 1 000 affichages.
+
+## Un site de vente de films en PHP et MySQL
+
+Il y a des comptes, une recherche et un panier. Les mots de passe sont protégés et les données sont dans une base MySQL.
+
+**Ce que je montre :** le parcours complet, de l'inscription au panier.
+
+## SupRailroad, une appli de transport sur Figma
+
+Ici, pas de code. J'ai imaginé 7 utilisateurs types, puis dessiné 15 écrans pour mobile et ordinateur.
+
+**Ce que je montre :** pourquoi j'ai fait ces choix, pas seulement les écrans.
+
+## Mes autres projets
+
+- Le jeu des Amazones en Python, avec plusieurs tailles de plateau. Celui-là, je ne l'ai pas fait seule.
+- Un jeu de combat au tour par tour en C, avec une sauvegarde de la partie.
+- Une base de données MySQL pour partager des dépenses entre plusieurs personnes.
+- Ce site, fait pour un projet de référencement. L'histoire est sur la page [À propos](/a-propos/).
+
+## Comment présenter un projet dans un portfolio
+
+1. Dire à quoi il sert, en une phrase.
+2. Dire ce qu'on a fait soi-même, surtout si on était plusieurs.
+3. Citer les outils utilisés.
+4. Montrer une image, une vidéo ou une démo.
+5. Expliquer une difficulté et comment on l'a réglée.
+
+Trois projets bien expliqués valent mieux que dix liens sans un mot.
+
+## Et après le portfolio ?
+
+Un portfolio aide à trouver un stage, une alternance ou un premier client. Si vous pensez à vous lancer seul, lisez aussi [comment devenir développeur freelance à Paris](/devenir-developpeur-freelance-paris/).
