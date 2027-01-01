@@ -27,7 +27,7 @@ Source : [baromètre TJMètre pour Paris](https://tjmetre.fr/tjm/developpeur/par
 
 D'après le même baromètre, un développeur à Paris facture environ 12 % de plus que la moyenne en France. Les loyers sont plus chers, et il y a beaucoup de grandes entreprises qui recrutent des freelances.
 
-La technologie compte aussi. Un développeur WordPress est autour de 410 € par jour, un développeur Java autour de 610 €.
+La technologie compte aussi. Un [développeur WordPress à Paris](/tarif-developpeur-wordpress-paris/) est autour de 410 € par jour, un développeur Java autour de 610 €.
 
 ## Calculer le budget de son projet
 
