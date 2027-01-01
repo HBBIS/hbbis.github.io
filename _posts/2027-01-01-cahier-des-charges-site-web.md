@@ -2,6 +2,11 @@
 title: "Cahier des charges d'un site web : modèle gratuit à copier"
 court: Cahier des charges
 description: "Un modèle simple de cahier des charges pour votre site web, à copier et à envoyer à un développeur freelance pour avoir un vrai devis."
+photo: photo-1599008633840-052c7f756385
+photo_alt: "Carnet vierge et café sur une table en bois"
+image:
+  path: "https://images.unsplash.com/photo-1599008633840-052c7f756385?w=1200&h=630&fit=crop&q=75&fm=jpg"
+  alt: "Carnet vierge et café sur une table en bois"
 ---
 Un cahier des charges, c'est juste une page qui explique votre projet. Elle évite les malentendus et permet de comparer les devis. Copiez le modèle plus bas et remplissez-le.
 

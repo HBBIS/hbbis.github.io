@@ -2,6 +2,11 @@
 title: "Développeur freelance ou agence web à Paris : que choisir ?"
 court: Freelance ou agence
 description: "Prix, délais, suivi : les différences entre un développeur freelance et une agence web à Paris, et comment choisir selon votre projet."
+photo: photo-1678624451056-07439bc56ba7
+photo_alt: "Deux portes en bois côte à côte sur une façade en pierre"
+image:
+  path: "https://images.unsplash.com/photo-1678624451056-07439bc56ba7?w=1200&h=630&fit=crop&q=75&fm=jpg"
+  alt: "Deux portes en bois côte à côte sur une façade en pierre"
 ---
 Pour un projet simple et précis, un freelance suffit souvent. Pour un gros projet avec plusieurs métiers en même temps, une agence est plus adaptée.
 

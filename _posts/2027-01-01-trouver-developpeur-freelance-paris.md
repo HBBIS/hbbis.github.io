@@ -2,6 +2,11 @@
 title: "Comment trouver un développeur freelance à Paris ?"
 court: Trouver
 description: "Où chercher un développeur freelance à Paris, quelles questions lui poser et quoi vérifier avant de signer le devis."
+photo: photo-1544244790-9aebdd40c942
+photo_alt: "Vue sur les toits de Paris et la butte Montmartre"
+image:
+  path: "https://images.unsplash.com/photo-1544244790-9aebdd40c942?w=1200&h=630&fit=crop&q=75&fm=jpg"
+  alt: "Vue sur les toits de Paris et la butte Montmartre"
 ---
 Le plus efficace, c'est de savoir ce qu'on veut, de comparer trois profils et de vérifier leurs projets avant de signer. Voilà comment faire.
 

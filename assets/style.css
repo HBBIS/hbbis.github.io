@@ -58,6 +58,7 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid #c9
 .trois{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.7vw,28px);margin-top:36px}
 .trois .carte h3{margin-bottom:.5em}
 .trois .carte p:last-child{margin:0}
+a.carte.arrive.vu:hover{transform:translateY(-4px);transition-delay:0s;transition-duration:.25s}
 a.carte{display:flex;flex-direction:column;text-decoration:none;color:var(--t);background:#fff;box-shadow:inset 0 0 0 1px var(--l);transition:box-shadow .2s,transform .2s}
 a.carte:hover{transform:translateY(-4px);box-shadow:inset 0 0 0 2px var(--b),var(--ombre)}
 a.carte .genre{align-self:flex-start;background:var(--r);color:var(--b);font-weight:700;font-size:.92rem;border-radius:99px;padding:4px 14px;margin-bottom:18px}
@@ -69,6 +70,34 @@ details[open] summary::after{content:"–"}
 details p{padding-bottom:20px;margin:0}
 .bandeau{display:flex;flex-wrap:wrap;gap:24px 60px;align-items:center;justify-content:space-between;background:var(--r);border-radius:32px;padding:clamp(28px,4vw,64px)}
 .bandeau p{margin:.7em 0 0;max-width:58ch}
+
+/* photos */
+.cadre{display:block;overflow:hidden;background:var(--r)}
+.cadre img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:16/10;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.rond{border-radius:28px}
+a.photo{padding:0;overflow:hidden}
+a.photo>*:not(.cadre){margin-left:26px;margin-right:26px}
+a.photo .genre{margin-top:22px;margin-bottom:14px}
+a.photo>:last-child{margin-bottom:28px}
+a.photo:hover .cadre img{transform:scale(1.07)}
+.paris{margin:clamp(8px,1.4vw,24px) clamp(8px,1.4vw,24px) 0;border-radius:32px;overflow:hidden;background:var(--r)}
+.paris img{display:block;width:100%;height:clamp(220px,34vw,560px);object-fit:cover}
+.milieu{align-items:center}
+.deux.milieu{grid-template-columns:1fr 1.15fr}
+.entete.avec .bloc{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,5vw,84px);align-items:center}
+
+/* transitions */
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.32s}
+.haut{view-transition-name:barre}
+@keyframes monte{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.une h1,.une p,.une .bouton,.une .calc,.entete h1,.entete p,.entete .cadre{animation:monte .7s cubic-bezier(.2,.7,.2,1) both}
+.une p,.entete p{animation-delay:.1s}.une .bouton{animation-delay:.2s}.une .calc,.entete .cadre{animation-delay:.25s}
+.js .arrive{opacity:0;transform:translateY(34px);transition:opacity .7s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .7s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.js .arrive.vu{opacity:1;transform:none}
+.js .barres i{transform:scaleX(0);transform-origin:left;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .barres.vu i{transform:none}
+.barres li:nth-child(2) i{transition-delay:.07s}.barres li:nth-child(3) i{transition-delay:.14s}.barres li:nth-child(4) i{transition-delay:.21s}.barres li:nth-child(5) i{transition-delay:.28s}.barres li:nth-child(6) i{transition-delay:.35s}.barres li:nth-child(7) i{transition-delay:.42s}
 
 /* calculateur */
 .calc{background:#fff;color:var(--t);border-radius:26px;padding:clamp(24px,2.5vw,40px)}
@@ -135,9 +164,9 @@ dt{font:700 1.25rem Titres,sans-serif;color:var(--b)}dd{margin:.4em 0 0}
 .liens{flex-direction:column}
 #nav .liens a{padding:13px 18px;font-size:1.13rem}
 #nav .cta{display:block;text-align:center;margin-top:12px;padding:15px}
-.une .bloc,.deux{grid-template-columns:minmax(0,1fr)}
+.une .bloc,.deux,.deux.milieu,.entete.avec .bloc{grid-template-columns:minmax(0,1fr)}
 .corps{grid-template-columns:minmax(0,1fr)}.cote{position:static}
 .trois.fixe{grid-template-columns:1fr}
 .bas .bloc{grid-template-columns:1fr 1fr}.bas .bloc>:first-child{grid-column:1/-1}}
 @media(max-width:640px){.une,.entete,.bandeau,.bas{border-radius:24px}.bas{border-radius:24px 24px 0 0}.trois,.mots,.duo{grid-template-columns:1fr}.pleine .colonnes{columns:1}.bouton{display:block;text-align:center;margin-right:0}.barres li{grid-template-columns:88px 1fr 58px;gap:10px}th,td{padding:11px 10px}.texte{font-size:1.08rem}table{font-size:.98rem}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}a.carte:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}.js .arrive,.js .barres i{opacity:1;transform:none}*{animation:none!important;transition:none!important;scroll-behavior:auto!important}a.carte:hover,a.photo:hover .cadre img{transform:none}}

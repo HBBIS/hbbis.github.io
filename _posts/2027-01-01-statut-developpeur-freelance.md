@@ -2,6 +2,11 @@
 title: "Quel statut pour un développeur freelance ?"
 court: Statut
 description: "Micro-entreprise, EURL, SASU ou portage salarial : les statuts possibles pour un développeur freelance, avec les plafonds de 2027."
+photo: photo-1761322572550-967ea8c0bfd9
+photo_alt: "Carnet ouvert et stylo sur un bureau en bois"
+image:
+  path: "https://images.unsplash.com/photo-1761322572550-967ea8c0bfd9?w=1200&h=630&fit=crop&q=75&fm=jpg"
+  alt: "Carnet ouvert et stylo sur un bureau en bois"
 ---
 Pour débuter, la micro-entreprise est souvent le choix le plus simple. Si les revenus montent ou si les frais sont élevés, une société peut devenir plus intéressante.
 

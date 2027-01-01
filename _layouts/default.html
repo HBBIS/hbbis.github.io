@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title }}</title>
 {% seo title=false %}
+<script>document.documentElement.className="js"</script>
+<link rel="preconnect" href="https://images.unsplash.com">
 <link rel="preload" href="/assets/titres.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css">
 <link rel="icon" href="/assets/icone.svg" type="image/svg+xml">
@@ -27,10 +29,11 @@
 <main id="contenu">
 {% if page.article %}
 <article>
-<div class="entete"><div class="bloc">
+<div class="entete avec"><div class="bloc"><div>
 <p class="fil"><a href="/">Développeur freelance Paris</a> › {{ page.court }}</p>
 <h1>{{ page.title }}</h1>
-<p class="infos">Par <a href="/a-propos/">Hadassa Bismuth</a>, mis à jour le {{ page.date | date: "%d/%m/%Y" }}</p>
+<p class="infos">Par <a href="/a-propos/">Hadassa Bismuth</a>, mis à jour le {{ page.date | date: "%d/%m/%Y" }}</p></div>
+<div class="cadre rond"><img src="https://images.unsplash.com/{{ page.photo }}?w=1000&q=70&fm=webp&fit=crop&ar=16:10" srcset="https://images.unsplash.com/{{ page.photo }}?w=600&q=70&fm=webp&fit=crop&ar=16:10 600w, https://images.unsplash.com/{{ page.photo }}?w=1000&q=70&fm=webp&fit=crop&ar=16:10 1000w" sizes="(max-width:980px) 92vw, 42vw" alt="{{ page.photo_alt }}" width="1600" height="1000" fetchpriority="high"></div>
 </div></div>
 <div class="bloc corps">
 <nav class="sommaire cote" aria-label="Sommaire"><b>Dans cet article</b><ol></ol></nav>
@@ -44,7 +47,7 @@
 <p>Une question ? <a href="https://github.com/HBBIS/hbbis.github.io/issues/new" target="_blank" rel="noopener">Posez-la ici</a> avec un compte GitHub. Elle peut devenir un article.</p></div></aside>
 </div></article>
 <section class="bloc section"><h2>À lire ensuite</h2><div class="trois">
-{% assign n = 0 %}{% for p in site.posts %}{% if p.url != page.url and n < 3 %}{% assign n = n | plus: 1 %}<a class="carte" href="{{ p.url }}"><span class="genre">{{ p.court }}</span><h3>{{ p.title }}</h3></a>
+{% assign n = 0 %}{% for p in site.posts %}{% if p.url != page.url and n < 3 %}{% assign n = n | plus: 1 %}<a class="carte photo" href="{{ p.url }}"><span class="cadre"><img src="https://images.unsplash.com/{{ p.photo }}?w=800&q=70&fm=webp&fit=crop&ar=16:10" srcset="https://images.unsplash.com/{{ p.photo }}?w=480&q=70&fm=webp&fit=crop&ar=16:10 480w, https://images.unsplash.com/{{ p.photo }}?w=800&q=70&fm=webp&fit=crop&ar=16:10 800w" sizes="(max-width:640px) 92vw, 31vw" alt="{{ p.photo_alt }}" width="1600" height="1000" loading="lazy"></span><span class="genre">{{ p.court }}</span><h3>{{ p.title }}</h3></a>
 {% endif %}{% endfor %}</div></section>
 {% else %}
 {{ content }}

@@ -13,6 +13,7 @@ description: "Combien coûte un développeur freelance à Paris ? Comment en tro
 <label for="jours">Nombre de jours</label><input id="jours" name="jours" type="number" min="1" max="400" value="10">
 <p>Budget estimé, hors taxes<output>4 900 €</output></p></form>
 </div></section>
+<figure class="paris"><img src="https://images.unsplash.com/photo-1632854270262-bb5208ed2488?w=2000&q=70&fm=webp&fit=crop&ar=21:8" srcset="https://images.unsplash.com/photo-1632854270262-bb5208ed2488?w=800&q=70&fm=webp&fit=crop&ar=21:8 800w, https://images.unsplash.com/photo-1632854270262-bb5208ed2488?w=1400&q=70&fm=webp&fit=crop&ar=21:8 1400w, https://images.unsplash.com/photo-1632854270262-bb5208ed2488?w=2000&q=70&fm=webp&fit=crop&ar=21:8 2000w" sizes="97vw" alt="Les toits de Paris au lever du jour" width="2100" height="800" loading="lazy"></figure>
 <section class="bloc section deux"><div>
 <h2>Quel est le tarif d'un développeur freelance à Paris ?</h2>
 <p class="grand">570 €</p>
@@ -29,17 +30,18 @@ description: "Combien coûte un développeur freelance à Paris ? Comment en tro
 </ul>
 <p class="source">Tarif médian par jour à Paris. Source : <a href="https://tjmetre.fr/tjm/developpeur/paris">TJMètre</a>, fin 2026.</p></div>
 </section>
-<section class="bloc section"><div class="deux">
-<h2>Freelance, agence ou salarié : que choisir ?</h2>
-<div><p>Un développeur freelance crée ou améliore des sites, des applications et des logiciels. Il travaille à son compte. Une entreprise l'appelle pour une mission précise, sans l'embaucher.</p>
-<p>À Paris, certaines missions se font au bureau, d'autres à distance, et beaucoup mélangent les deux.</p></div></div>
+<section class="bloc section"><div class="deux milieu">
+<div><h2>Freelance, agence ou salarié : que choisir ?</h2>
+<p>Un développeur freelance crée ou améliore des sites, des applications et des logiciels. Il travaille à son compte. Une entreprise l'appelle pour une mission précise, sans l'embaucher.</p>
+<p>À Paris, certaines missions se font au bureau, d'autres à distance, et beaucoup mélangent les deux.</p></div>
+<div class="cadre rond"><img src="https://images.unsplash.com/photo-1587620962725-abab7fe55159?w=1400&q=70&fm=webp&fit=crop&ar=16:10" srcset="https://images.unsplash.com/photo-1587620962725-abab7fe55159?w=600&q=70&fm=webp&fit=crop&ar=16:10 600w, https://images.unsplash.com/photo-1587620962725-abab7fe55159?w=1000&q=70&fm=webp&fit=crop&ar=16:10 1000w, https://images.unsplash.com/photo-1587620962725-abab7fe55159?w=1400&q=70&fm=webp&fit=crop&ar=16:10 1400w" sizes="(max-width:980px) 92vw, 52vw" alt="Ordinateur portable affichant du code sur un bureau" width="1600" height="1000" loading="lazy"></div></div>
 <div class="trois fixe">
 <div class="carte"><h3>Un freelance</h3><p>Pour un projet précis, avec une date de fin. Vous parlez directement à la personne qui code.</p></div>
 <div class="carte"><h3>Une agence</h3><p>Pour un gros projet qui demande du design, du code et du marketing en même temps.</p></div>
 <div class="carte"><h3>Un salarié</h3><p>Pour du travail tous les jours, pendant plusieurs années.</p></div>
 </div></section>
 <section class="bloc section"><h2>Les guides</h2><div class="trois">
-{% for p in site.posts %}<a class="carte" href="{{ p.url }}"><span class="genre">{{ p.court }}</span><h3>{{ p.title }}</h3><p>{{ p.description }}</p></a>
+{% for p in site.posts %}<a class="carte photo" href="{{ p.url }}"><span class="cadre"><img src="https://images.unsplash.com/{{ p.photo }}?w=800&q=70&fm=webp&fit=crop&ar=16:10" srcset="https://images.unsplash.com/{{ p.photo }}?w=480&q=70&fm=webp&fit=crop&ar=16:10 480w, https://images.unsplash.com/{{ p.photo }}?w=800&q=70&fm=webp&fit=crop&ar=16:10 800w" sizes="(max-width:640px) 92vw, 31vw" alt="{{ p.photo_alt }}" width="1600" height="1000" loading="lazy"></span><span class="genre">{{ p.court }}</span><h3>{{ p.title }}</h3><p>{{ p.description }}</p></a>
 {% endfor %}</div></section>
 <section class="bloc section"><div class="bandeau"><div><h2>Besoin d'un devis clair ?</h2><p>Copiez le modèle de cahier des charges, remplissez-le et envoyez-le à plusieurs développeurs. Les prix seront plus faciles à comparer.</p></div><a class="bouton plein" href="/cahier-des-charges-site-web/">Voir le modèle gratuit</a></div></section>
 <section class="bloc section deux"><h2>Questions fréquentes</h2><div>

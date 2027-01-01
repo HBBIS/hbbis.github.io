@@ -2,6 +2,11 @@
 title: "Devenir développeur freelance à Paris : par où commencer ?"
 court: Devenir
 description: "Compétences, portfolio, tarif, premiers clients : les étapes pour devenir développeur freelance à Paris, même en sortant d'école."
+photo: photo-1555099962-4199c345e5dd
+photo_alt: "Ordinateur portable avec du code, à côté de plantes vertes"
+image:
+  path: "https://images.unsplash.com/photo-1555099962-4199c345e5dd?w=1200&h=630&fit=crop&q=75&fm=jpg"
+  alt: "Ordinateur portable avec du code, à côté de plantes vertes"
 ---
 Pour se lancer, il faut quatre choses : une compétence claire, des projets à montrer, un statut et un premier client. Le diplôme n'est pas obligatoire.
 

@@ -33,6 +33,21 @@
     addEventListener('scroll', suivre, { passive: true }); suivre();
   });
 
+  // apparition des blocs quand on descend
+  var blocs = document.querySelectorAll('.section > h2, .deux > *, .trois > *, .bandeau, .paris, .duo > *, .mots > *, details, .suite > *');
+  var barres = document.querySelectorAll('.barres');
+  if ('IntersectionObserver' in window) {
+    var oeil = new IntersectionObserver(function (vus) {
+      vus.forEach(function (v) { if (v.isIntersecting) { v.target.classList.add('vu'); oeil.unobserve(v.target); } });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    blocs.forEach(function (b) {
+      var rang = Array.prototype.indexOf.call(b.parentNode.children, b);
+      b.style.setProperty('--d', (rang % 3) * 0.09 + 's');
+      b.classList.add('arrive'); oeil.observe(b);
+    });
+    barres.forEach(function (b) { oeil.observe(b); });
+  } else { barres.forEach(function (b) { b.classList.add('vu'); }); }
+
   document.querySelectorAll('[data-copier]').forEach(function (b) {
     b.addEventListener('click', function () {
       navigator.clipboard.writeText(b.dataset.copier).then(function () { b.textContent = 'Lien copié'; }, function () { b.textContent = b.dataset.copier; });

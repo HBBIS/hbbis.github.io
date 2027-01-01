@@ -2,6 +2,11 @@
 title: "Tarif d'un développeur freelance à Paris en 2027"
 court: Tarifs
 description: "570 € par jour en médiane à Paris. Les tarifs d'un développeur freelance selon l'expérience, et comment calculer le budget de votre projet."
+photo: photo-1611125832047-1d7ad1e8e48f
+photo_alt: "Calculatrice et stylo posés sur un carnet rouge"
+image:
+  path: "https://images.unsplash.com/photo-1611125832047-1d7ad1e8e48f?w=1200&h=630&fit=crop&q=75&fm=jpg"
+  alt: "Calculatrice et stylo posés sur un carnet rouge"
 ---
 À Paris, le tarif médian d'un développeur freelance est de **570 € par jour**. Un sur deux demande plus, un sur deux demande moins. La plupart se situent entre 500 € et 630 €.
 
